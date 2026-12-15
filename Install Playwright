@@ -1,0 +1,11 @@
+To install Playwright:
+
+Make sure Python is installed on your computer.
+
+Right-click the Windows Start button and select Terminal or PowerShell.
+
+Enter the following command and press Enter:
+
+python -m pip install playwright
+
+Once the installation is complete, you can run the Hulu M3U Generator.
