@@ -655,6 +655,24 @@ WMC IPTV was created to bring modern live-TV sources into the classic Windows Me
 See the included documentation and **COPYRIGHT.txt** for copyright information and third-party acknowledgements.
 
 
+---
+
+## 🛠 Build Your Own WMC Add-In (Full Source Template)
+
+Want to build your own native **Windows Media Center** add-in (such as **Weather**, **News**, **Sports**, or **Trailers**) without needing Visual Studio? The **[`WMC-Internet-Radio.zip`](WMC-Internet-Radio.zip)** package provides a complete, working C# + MCML source template by **Boxcar32** that you can extract and adapt for any custom WMC Start Menu strip.
+
+### What You Can Build & Reuse from This Source
+
+- 🧩 **Complete WMC Add-In Architecture** — Shows how to implement `IAddInModule` / `IAddInEntryPoint`, bind C# data models (`ModelItem`) to MCML UI pages, and navigate screens with `HistoryOrientedPageSession`.
+- 🌐 **Live API & Image Fetching** — Demonstrates background HTTP JSON polling, thread-safe UI updates (`DeferredInvoke`), and dynamic remote image loading (`QueueImage`) that you can adapt for weather forecasts, radar maps, or live scores.
+- 🖥 **Native 10-Foot MCML Layouts** — Includes ready-to-customize XML templates for Start Menu strip tiles, scrollable card grids (`Gallery`), and split detail screens (`Details`).
+- 📦 **Zero-Visual-Studio Build & Installer Pipeline** — Includes `Build.ps1` and `WMCInternetRadio.iss` (Inno Setup) to sign your `.dll`, register it in the GAC, and package a clean Windows installer `.exe`.
+
+### Get the Source
+
+- 📦 **[`WMC-Internet-Radio.zip`](WMC-Internet-Radio.zip)** — Full C# (`InternetRadio.cs`), MCML (`InternetRadio.mcml`), build script, and Inno Setup packaging files.
+
+
 
 
 ---
