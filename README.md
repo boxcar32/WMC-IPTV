@@ -2,7 +2,7 @@
 
 ## 🎬 Video Showcase: WMC & Custom Add-Ons on Windows 11
 
-[![Watch Windows Media Center in 2026/27 | Custom Add-ons Showcase on Windows 11](https://youtube.com)](https://youtube.com)
+[![Watch Windows Media Center in 2026/27 | Custom Add-ons Showcase on Windows 11]([https://youtube.com](https://www.youtube.com/watch?v=oNjuREvJf1g))]([https://youtube.com](https://www.youtube.com/watch?v=oNjuREvJf1g))
 
 > *Click the image above to watch the full 3:55 demonstration of WMC IPTV, Weather Center, Sports Scores, Movie Trailers, Internet Radio, Traffic, and News running natively on Windows 11.*
 
