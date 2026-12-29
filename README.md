@@ -6,6 +6,10 @@
 
 > *Click the image above to watch the full 3:55 demonstration of WMC IPTV, Weather Center, Sports Scores, Movie Trailers, Internet Radio, Traffic, and News running natively on Windows 11.*
 ores, Movie Trailers, Internet Radio, Traffic, and News running natively on Windows 11.*
+>
+> How to Install WMC IPTV ClearQAM Edition | Windows Media Center Setup Guide 2026/27: https://www.youtube.com/watch?v=9qD5eI4jTPs
+>
+> How to Install WMC IPTV DVB-T Edition | Windows Media Center Setup Guide 2026/27: https://www.youtube.com/watch?v=KSQgVQaDzxk
 
 
 
