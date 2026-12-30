@@ -414,6 +414,48 @@ Version 1.1 includes the portable puppeteer-stream extension required by CC4C.
 
 This fixes the previous dependency on a developer-machine extension path and allows CC4C to operate on newly installed computers.
 
+### YouTube TV M3U Generator (Optional)
+
+Automatically create your own `yttv.m3u` from the channel lineup visible in your signed-in YouTube TV Live guide. No need to copy each channel link by hand.
+
+**[View / download YTTV-M3U-Generator.py](YTTV-M3U-Generator.py)**
+
+This standalone Python utility is separate from the WMC IPTV installer. It reads visible channel names and normal YouTube TV watch-page links, scrolls the guide in both directions, removes duplicates, and assigns sequential channel numbers starting at 100. It does not retrieve media streams, passwords, cookies, or private API data.
+
+**Test result:** 111 unique channel entries (100–210) were generated and verified for playlist structure on the developer's lineup. Individual playback of all 111 links has not been verified; the lineup and links may differ by account, region, and time.
+
+#### How to use (Windows 10/11)
+
+1. Install Python 3 and Google Chrome if needed. Download the generator using the link above and GitHub's **Download raw file** button.
+2. Open PowerShell in the folder containing the downloaded script and install Playwright:
+
+   ```powershell
+   python -m pip install playwright
+   ```
+
+3. When no recordings or playback are using the CC4C profile, close its Chrome windows and stop CC4C normally. Do not interrupt active recordings.
+4. Run the following command (the default profile is `%LOCALAPPDATA%\ChromeCapture\chromedata`):
+
+   ```powershell
+   python .\YTTV-M3U-Generator.py
+   ```
+
+   To use a separate browser profile instead, run:
+
+   ```powershell
+   python .\YTTV-M3U-Generator.py --profile "$env:LOCALAPPDATA\YTTV-M3U-Generator\ChromeProfile"
+   ```
+
+5. In the Chrome window, sign in manually with your own authorized YouTube TV account if needed, open **Live**, and select your preferred guide lineup (Default or Custom).
+6. Return to PowerShell and press **Enter**. The script scans the guide automatically and saves `yttv.m3u` beside the script. If a file already exists, it creates a timestamped output instead of overwriting it.
+7. Review the generated playlist. Select it as a compatible source in the existing WMC IPTV setup workflow, keeping any other sources and existing mappings backed up. Use Stage 2 to match guide listings after installing the desired channels.
+
+The output uses ordinary HTTPS YouTube TV watch-page links, not direct HLS URLs. A valid subscription and supported playback environment are still required; this utility does not bypass access restrictions. Use only where authorized by the service and applicable terms.
+
+If the scan is interrupted or cannot finish, it writes a `yttv.partial.m3u` preview when channels were found. Review it and retry before importing. Changes to the YouTube TV guide may require an update to the generator.
+
+Keep your generated playlist and browser profile private. Never upload your Chrome profile, cookies, credentials, or personal playlist to GitHub.
+
 ### First-Time Setup
 
 On a new installation:
